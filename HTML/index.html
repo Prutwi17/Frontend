@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML All Tags Demo (Using DIV)</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        header, footer { background: #000000; color: white; padding: 10px; }
+        nav a { margin: 10px; color: white; }
+        .container { margin: 20px 0; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>HTML All Tags Example</h1>
+    <nav>
+        <a href="#text">Text</a>
+        <a href="#media">Media</a>
+        <a href="#form">Form</a>
+    </nav>
+</header>
+
+<!-- Text Section -->
+<div class="container" id="text">
+    <h2>Text Formatting</h2>
+    <p>This is <b>bold</b>, <i>italic</i>, <u>underline</u>, and <mark>highlighted</mark> text.</p>
+    <p>H<sub>2</sub>O and X<sup>2</sup></p>
+    <blockquote>This is a blockquote example.</blockquote>
+    <pre>
+Line 1
+Line 2
+    </pre>
+</div>
+
+<!-- Links -->
+<div class="container">
+    <h2>Links</h2>
+    <a href="https://www.google.com" target="_blank">Go to Google</a><br>
+    <a href="mailto:test@example.com">Send Email</a>
+</div>
+
+<!-- Image -->
+<div class="container" id="media">
+    <h2>Image</h2>
+    <img src="https://via.placeholder.com/300" alt="Sample Image">
+</div>
+
+<!-- Audio -->
+<div class="container">
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<!-- Video -->
+<div class="container">
+    <h2>Video</h2>
+    <video width="320" height="240" controls>
+        <source src="sample.mp4" type="video/mp4">
+    </video>
+</div>
+
+<!-- Lists -->
+<div class="container">
+    <h2>Lists</h2>
+
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+
+    <ol>
+        <li>First</li>
+        <li>Second</li>
+    </ol>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>Markup language</dd>
+    </dl>
+</div>
+
+<!-- Table -->
+<div class="container">
+    <h2>Table</h2>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>Om</td>
+            <td>22</td>
+        </tr>
+    </table>
+</div>
+
+<!-- Form -->
+<div class="container" id="form">
+    <h2>Form</h2>
+    <form>
+        <label>Name:</label>
+        <input type="text"><br><br>
+
+        <label>Password:</label>
+        <input type="password"><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female<br><br>
+
+        <label>Skills:</label>
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS<br><br>
+
+        <label>Country:</label>
+        <select>
+            <option>India</option>
+            <option>USA</option>
+        </select><br><br>
+
+        <textarea placeholder="Write something..."></textarea><br><br>
+
+        <input type="submit">
+        <input type="reset">
+    </form>
+</div>
+
+<!-- Semantic-like structure using div -->
+<div class="container">
+    <h2>Article</h2>
+    <div>
+        <h3>Article Title</h3>
+        <p>This is an article section.</p>
+    </div>
+
+    <div>
+        <p>This is aside content.</p>
+    </div>
+
+    <div>
+        <img src="https://via.placeholder.com/150">
+        <p>Sample Figure</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 HTML Demo Page</p>
+</footer>
+
+</body>
+</html>
